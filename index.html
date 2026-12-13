@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <h1>Dark Mode Toggle</h1>
+    <button onclick="toggleDarkMode()">Toggle Dark Mode</button>
+   
+   <script>
+        let isDark = false;
+    function toggleDarkMode(){
+            isDark = !isDark;
+            document.body.style.background = isDark ? 
+            "black" : "white";
+            document.body.style.color = isDark?
+            "white" : "black";
+    }
+</script>
+   
+</body>
+</html>
+    </head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angel Avila | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+
+<body>
+    
+        
+
+    <!-- Header Section -->
+    <header class="header">
+        <a href="#hero" class="logo"><span>Angel</span> Avila</a>
+
+        <nav class="navbar">
+            <a href="#hero" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#hobbies">Hobbies</a>
+            <a href="#food-likes">Food Likes</a>
+        </nav>
+
+        <a href="#contact" class="contact-btn">Contact Me</a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1>Hello, I'm <span>Angel Avila</span></h1>     
+            <h3>BS Computer Science Student</h3>
+            <p>Passionate about coding, continuous learning, and building software solutions for the future.</p>
+            <div class="hero-box">
+                <a href="#contact" class="btn hero-1">Hire Me</a>
+                <a href="#experience" class="btn hero-2">Experience</a>
+            </div>
+        </div>
+
+        <div class="hero-img">
+            <img src="image.png" alt="Angel Avila">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-content">
+            <h2 class="heading">About <span>Me</span></h2>
+            <p>
+                Twenty years of age. A Second-year student currently taking a Bachelor of Science in Computer Science at AISAT College. 
+                My greatest goal in my life is simply to finish my studies. I look forward to the day when all the hardships my family and I 
+                have endured during my college years are finally behind us. Someday, I hope to become a full-fledged professional programmer.
+            </p>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+        <h2 class="heading">My <span>Experience</span></h2>
+        <div class="experience-container">
+            <div class="exp-card">
+                <i class='bx bx-code-alt'></i>
+                <h3>Academic Coding Projects</h3>
+                <p>Developed various Java and C++ assignments, focusing on object-oriented programming principles, algorithms, and logic building.</p>
+            </div>
+            <div class="exp-card">
+                <i class='bx bx-laptop'></i>
+                <h3>Web Development Practice</h3>
+                <p>Built responsive web designs using HTML5, CSS3, JavaScript, and external styling platforms.</p>
+            </div>
+            <div class="exp-card">
+                <i class='bx bx-group'></i>
+                <h3>School Teamwork</h3>
+                <p>Collaborated with fellow Computer Science students on group presentations, system designs, and documentation projects.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hobbies Section -->
+    <section class="hobbies" id="hobbies">
+        <h2 class="heading">My <span>Hobbies</span></h2>
+        <div class="grid-container">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&q=80&w=500" alt="Playing Games">
+                <div class="card-info">
+                    <i class='bx bx-game'></i>
+                    <h3>Playing Online Games</h3>
+                    <p>Enhancing strategy and teamwork skills through online competitive games.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=500" alt="Listening to Music">
+                <div class="card-info">
+                    <i class='bx bx-headphone'></i>
+                    <h3>Listening to Music</h3>
+                    <p>Unwinding and staying focused while coding with background music.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=500" alt="Coding">
+                <div class="card-info">
+                    <i class='bx bx-code-block'></i>
+                    <h3>Coding</h3>
+                    <p>Exploring new logic, languages, and building interactive software layouts.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Food Likes Section -->
+    <section class="food-likes" id="food-likes">
+        <h2 class="heading">Food <span>Likes</span></h2>
+        <div class="grid-container">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&q=80&w=500" alt="Adobo">
+                <div class="card-info">
+                    <i class='bx bx-restaurant'></i>
+                    <h3>Chicken & Pork Adobo</h3>
+                    <p>A classic savory Filipino dish that serves as the ultimate comfort food.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="c:Pizza.png?auto=format&fit=crop&q=80&w=500" alt="Pizza">
+                <div class="card-info">
+                    <i class='bx bx-dish'></i>
+                    <h3>Pizza</h3>
+                    <p>Great snack for late-night study and programming sessions.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&q=80&w=500" alt="Desserts">
+                <div class="card-info">
+                    <i class='bx bx-cookie'></i>
+                    <h3>Sweet Desserts</h3>
+                    <p>Cakes, chocolates, and pastries that brighten up long school days.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <h2 class="heading">Contact <span>Me</span></h2>
+        <form action="#" class="contact-form">
+            <div class="input-box">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" required>
+            </div>
+            <div class="input-box">
+                <input type="number" placeholder="Mobile Number">
+                <input type="text" placeholder="Email Subject">
+            </div>
+            <textarea cols="30" rows="8" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn hero-1">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Angel Avila. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
